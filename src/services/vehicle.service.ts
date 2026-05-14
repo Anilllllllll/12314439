@@ -3,7 +3,7 @@ import { Vehicle, VehiclesResponse } from "../types";
 import { Log } from "../utils/logger";
 
 export const fetchVehicles = async (): Promise<Vehicle[]> => {
-  Log("backend", "info", "service", "Fetching vehicles from external API");
+  Log("backend", "info", "service", "Fetching vehicle data");
   try {
     const response = await axiosInstance.get<VehiclesResponse>("/vehicles");
     Log("backend", "info", "service", `Fetched ${response.data.vehicles.length} vehicle tasks`);
