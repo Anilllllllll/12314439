@@ -100,6 +100,7 @@ The server will start at `http://localhost:3000`.
 ## 📸 Proof of Execution (Screenshots)
 
 *The following screenshots demonstrate the Postman request, successful response, and response time proving the application functions correctly:*
+<img width="1592" height="947" alt="image" src="https://github.com/user-attachments/assets/1ebcaacf-d09d-46c5-8cb6-d16bb401c208" />
 
 ![API Request & Response](./screenshots/postman_proof.png)
 *(Note: Save your Postman screenshot as `postman_proof.png` inside a `screenshots` folder in this repository to display it here)*
