@@ -90,11 +90,19 @@ The server will start at `http://localhost:3000`.
       "TaskID": "2fb297e7-ee23-4729-90ca-be9dd6c4db26",
       "Duration": 5,
       "Impact": 6
-    },
-    ...
+    }
   ]
 }
 ```
+
+---
+
+## 📸 Proof of Execution (Screenshots)
+
+*The following screenshots demonstrate the Postman request, successful response, and response time proving the application functions correctly:*
+
+![API Request & Response](./screenshots/postman_proof.png)
+*(Note: Save your Postman screenshot as `postman_proof.png` inside a `screenshots` folder in this repository to display it here)*
 
 ---
 

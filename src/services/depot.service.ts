@@ -6,6 +6,7 @@ export const fetchDepots = async (): Promise<Depot[]> => {
   Log("backend", "info", "service", "Fetching depots from external API");
   try {
     const response = await axiosInstance.get<DepotsResponse>("/depots");
+    Log("backend", "debug", "service", `Raw depots response: ${JSON.stringify(response.data)}`);
     Log("backend", "info", "service", `Fetched ${response.data.depots.length} depots`);
     return response.data.depots;
   } catch (error: any) {
